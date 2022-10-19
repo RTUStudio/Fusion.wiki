@@ -1,3 +1,3 @@
-Author and License of Patches
+### Author and License of Patches
 * [Bukkits]()
 * [Extensions]()
