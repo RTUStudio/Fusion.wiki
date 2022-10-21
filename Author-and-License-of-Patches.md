@@ -41,3 +41,6 @@
 * [Suki](https://github.com/SuCraft/Suki)
   * Author: [SuCraft](https://github.com/SuCraft)
   * License: [AGPL-3.0](https://github.com/SuCraft/SuCraft/blob/main/LICENSE)
+* [Yatopia](https://github.com/YatopiaMC/Yatopia)
+  * Author: [YatopiaMC](https://github.com/YatopiaMC)
+  * License: [MIT](https://github.com/YatopiaMC/Yatopia/blob/ver/1.16.5/Licensing/MIT.md)
