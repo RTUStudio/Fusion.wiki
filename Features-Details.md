@@ -1,4 +1,4 @@
-* **ZeroChunk** Extreme Optimized MultiThread View-Distance System to replace Vanilla System.
+* **ZeroChunk** Extreme Optimized __Multi-Threaded__ View-Distance System to replace Vanilla System.
 
 * **Multi-Threaded Chunk Generate** ([Paper](https://github.com/PaperMC/Paper))
 
