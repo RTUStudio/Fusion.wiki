@@ -51,3 +51,6 @@
 * [Starlight](https://github.com/PaperMC/Starlight)
   * Author: [PaperMC](https://github.com/PaperMC)
   * License: [GPL-3.0](https://github.com/PaperMC/Starlight/blob/fabric/LICENSE)
+* [Alternate Current](https://github.com/SpaceWalkerRS/alternate-current)
+  * Author: [SpaceWalkerRS](https://github.com/SpaceWalkerRS)
+  * License: [MIT](https://github.com/SpaceWalkerRS/alternate-current/blob/main/LICENSE)
