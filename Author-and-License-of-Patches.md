@@ -54,3 +54,6 @@
 * [Alternate Current](https://github.com/SpaceWalkerRS/alternate-current)
   * Author: [SpaceWalkerRS](https://github.com/SpaceWalkerRS)
   * License: [MIT](https://github.com/SpaceWalkerRS/alternate-current/blob/main/LICENSE)
+* [Lithium](https://github.com/CaffeineMC/lithium-fabric)
+  * Author: [CaffeineMC](https://github.com/CaffeineMC)
+  * License: [LGPL-3.0](https://github.com/CaffeineMC/lithium-fabric/blob/1.19.x/dev/LICENSE.txt)
