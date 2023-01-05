@@ -47,3 +47,7 @@
 * [SportPaper](https://github.com/Electroid/SportPaper)
   * Author: [Electroid](https://github.com/Electroid)
   * License: [GPL-3.0](https://github.com/Electroid/SportPaper/blob/master/LICENSE.md)
+### Mods
+* [Starlight](https://github.com/PaperMC/Starlight)
+  * Author: [PaperMC](https://github.com/PaperMC)
+  * License: [GPL-3.0](https://github.com/PaperMC/Starlight/blob/fabric/LICENSE)
