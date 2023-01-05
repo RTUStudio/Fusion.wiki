@@ -44,3 +44,6 @@
 * [Yatopia](https://github.com/YatopiaMC/Yatopia)
   * Author: [YatopiaMC](https://github.com/YatopiaMC)
   * License: [MIT](https://github.com/YatopiaMC/Yatopia/blob/ver/1.16.5/Licensing/MIT.md)
+* [SportPaper](https://github.com/Electroid/SportPaper)
+  * Author: [Electroid](https://github.com/Electroid)
+  * License: [GPL-3.0](https://github.com/Electroid/SportPaper/blob/master/LICENSE.md)
