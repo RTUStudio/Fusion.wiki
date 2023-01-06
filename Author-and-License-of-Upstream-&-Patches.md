@@ -1,4 +1,5 @@
-### Bukkits
+# Bukkits
+### Upstream
 * [Bukkit](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse) / [CraftBukkit](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/craftbukkit/browse) / [Spigot](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/spigot/browse)
   * Author: [Spigot](https://hub.spigotmc.org/stash/projects/SPIGOT)
   * License: [GPL-3.0](https://hub.spigotmc.org/stash/projects/SPIGOT/repos/bukkit/browse/LICENCE.txt)
@@ -11,12 +12,10 @@
 * [Purpur](https://github.com/PurpurMC/Purpur)
   * Author: [PurpurMC](https://github.com/PurpurMC)
   * License: [MIT](https://github.com/PurpurMC/Purpur/blob/ver/1.19.2/LICENSE)
+### Patched
 * [Mirai](https://github.com/etil2jz/Mirai)
   * Author: [etil2jz](https://github.com/etil2jz)
   * License: [GPL-3.0](https://github.com/etil2jz/Mirai/blob/ver/1.19.2/LICENSE.md)
-* [Purpur](https://github.com/PurpurMC/Purpur)
-  * Author: [PurpurMC](https://github.com/PurpurMC)
-  * License: [MIT](https://github.com/PurpurMC/Purpur/blob/ver/1.19.2/LICENSE)
 * [Prismarine](https://github.com/PrismarineTeam/Prismarine)
   * Author: [PrismarineTeam](https://github.com/PrismarineTeam)
   * License: [MIT](https://github.com/PrismarineTeam/Prismarine/blob/ver/1.19.2/LICENSE.md)
@@ -47,13 +46,17 @@
 * [SportPaper](https://github.com/Electroid/SportPaper)
   * Author: [Electroid](https://github.com/Electroid)
   * License: [GPL-3.0](https://github.com/Electroid/SportPaper/blob/master/LICENSE.md)
-### Mods
+# Mods
+### Upstream
 * [Starlight](https://github.com/PaperMC/Starlight)
   * Author: [PaperMC](https://github.com/PaperMC)
   * License: [GPL-3.0](https://github.com/PaperMC/Starlight/blob/fabric/LICENSE)
+  * Implemented by [PaperMC](https://github.com/PaperMC)
 * [Alternate Current](https://github.com/SpaceWalkerRS/alternate-current)
   * Author: [SpaceWalkerRS](https://github.com/SpaceWalkerRS)
   * License: [MIT](https://github.com/SpaceWalkerRS/alternate-current/blob/main/LICENSE)
+  * Implemented by [PaperMC](https://github.com/PaperMC)
+### Patched
 * [Lithium](https://github.com/CaffeineMC/lithium-fabric)
   * Author: [CaffeineMC](https://github.com/CaffeineMC)
   * License: [LGPL-3.0](https://github.com/CaffeineMC/lithium-fabric/blob/1.19.x/dev/LICENSE.txt)
