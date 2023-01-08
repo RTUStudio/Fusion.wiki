@@ -57,7 +57,9 @@
   * License: [MIT](https://github.com/SpaceWalkerRS/alternate-current/blob/main/LICENSE)
   * Implemented by [PaperMC](https://github.com/PaperMC)
 ### Patched
-* [No Chat Reports]()
+* [No Chat Reports](https://github.com/Aizistral-Studios/No-Chat-Reports)
+  * Author: [Aizistral Studios](https://github.com/Aizistral-Studios)
+  * License: [WTFPL](https://github.com/Aizistral-Studios/No-Chat-Reports/blob/1.19.3-Unified/LICENSE)
 * [Lithium](https://github.com/CaffeineMC/lithium-fabric)
   * Author: [CaffeineMC](https://github.com/CaffeineMC)
   * License: [LGPL-3.0](https://github.com/CaffeineMC/lithium-fabric/blob/1.19.x/dev/LICENSE.txt)
