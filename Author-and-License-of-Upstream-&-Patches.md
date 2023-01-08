@@ -69,3 +69,6 @@
 * [VMP](https://github.com/RelativityMC/VMP-fabric)
   * Author: [RelativityMC](https://github.com/RelativityMC)
   * License: [MIT](https://github.com/RelativityMC/VMP-fabric/blob/ver/1.19.3/LICENSE)
+* [Smooth Boot](https://github.com/UltimateBoomer/mc-smoothboot)
+  * Author: [UltimateBoomer](https://github.com/UltimateBoomer)
+  * License: [MIT](https://github.com/UltimateBoomer/mc-smoothboot/blob/1.18/LICENSE)
