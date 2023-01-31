@@ -47,7 +47,7 @@
   * Author: [Electroid](https://github.com/Electroid)
   * License: [GPL-3.0](https://github.com/Electroid/SportPaper/blob/master/LICENSE.md)
 * [Matter](https://github.com/plasmoapp/matter/)
-  * Author: [https://github.com/plasmoapp](https://github.com/plasmoapp)
+  * Author: [plasmoapp](https://github.com/plasmoapp)
   * License: [GPL-3.0](https://github.com/plasmoapp/matter/blob/master/PATCHES-LICENSE)
 # Mods
 ### Upstream
